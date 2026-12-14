@@ -1,0 +1,24 @@
+{
+  "source_i2_total_terms": 642,
+  "intentional_passthrough_terms": {
+    "EN-Funded by the EU-POS": "Sprite 资源定位键（欧盟资助徽标贴图名，修改会导致贴图丢失）",
+    "pinlogo": "内部测试占位符键名（未在正式界面显示文本）",
+    "help/": "原版词库自带空键（原版英文亦为空字符串）"
+  },
+  "translatable_i2_terms": 639,
+  "translated_i2_terms": 639,
+  "upstream_missing_keys_fixed": 7,
+  "csharp_and_scene_hardcoded_localized": 8,
+  "total_effective_translatable_entries": 654,
+  "total_translated_entries": 654,
+  "effective_coverage_percent": 100.0,
+  "unique_glyphs_count": 1516,
+  "unique_cjk_hanzi_count": 1416,
+  "validation_checks": {
+    "placeholder_hash_at_integrity": "PASS (0 errors)",
+    "richtext_and_sprite_tag_integrity": "PASS (0 errors)",
+    "empty_or_untranslated_check": "PASS (0 errors)",
+    "banned_mt_watermark_check": "PASS (0 errors)",
+    "quote_and_bracket_balance_check": "PASS (0 warnings)"
+  }
+}

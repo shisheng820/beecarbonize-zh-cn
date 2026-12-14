@@ -1,0 +1,18 @@
+# Build outputs
+plugin_src/**/bin/
+plugin_src/**/obj/
+*.user
+*.suo
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local staging / vendor downloads / game backups (never commit copyrighted game binaries)
+release_stage/
+vendor/
+ref_packages/
+backup_*/
+extracted/
+*.log
